@@ -29,7 +29,7 @@ A Netflix-inspired web app built with ⚡ **Vite**, 🔥 **Firebase**, and 💅 
 
 ```
 git clone https://github.com/Glaze0/Streaming-Site-like-NETFLIX.git
-cd net_c
+cd Streaming-Site-like-NETFLIX/net_c
 ```
 
 ### 2. Install Dependencies
@@ -47,7 +47,15 @@ npm install
 
 
 
-### 4. Run the App
+### 4. TMDB Setup
+
+Get a free API Read Access Token from [TMDB](https://www.themoviedb.org/settings/api). Copy `.env.example` to `.env` and put your token in it:
+
+```
+VITE_TMDB_TOKEN=your_tmdb_read_access_token
+```
+
+### 5. Run the App
 
 ```
 npm run dev

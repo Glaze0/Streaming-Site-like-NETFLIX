@@ -19,8 +19,7 @@ const Player = () => {
     method: "GET",
     headers: {
       accept: "application/json",
-      Authorization:
-        "Bearer eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI3ZDgwMTU0MmU3YTQwOTAwMjE4OGMyODRmNDg0MTEyNSIsIm5iZiI6MTc0MTU3NzEwMi4zOTIsInN1YiI6IjY3Y2U1YjhlMmJkMjFjODA2ZjExMGY5OCIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.dWc42zS40owV75A7uku3andzfd0p-iSx_1lZbec8ywA",
+      Authorization: `Bearer ${import.meta.env.VITE_TMDB_TOKEN}`,
     },
   };
 
